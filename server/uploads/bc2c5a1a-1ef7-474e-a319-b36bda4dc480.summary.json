@@ -1,0 +1,28 @@
+{
+  "id": "bc2c5a1a-1ef7-474e-a319-b36bda4dc480",
+  "filename": "nodc_D1900975_339.nc",
+  "storedFilename": "bc2c5a1a-1ef7-474e-a319-b36bda4dc480__nodc_D1900975_339.nc",
+  "storedPath": "C:\\Users\\viren\\Documents\\floatchat-sih\\server\\uploads\\bc2c5a1a-1ef7-474e-a319-b36bda4dc480__nodc_D1900975_339.nc",
+  "uploadedAt": "2025-09-23T12:16:39.106Z",
+  "processedAt": "2025-09-23T12:16:42.132Z",
+  "profiles": 58,
+  "measurements": 625,
+  "variables": [
+    "temperature",
+    "salinity",
+    "pressure",
+    "depth"
+  ],
+  "dimensions": {
+    "time": 157,
+    "depth": 261,
+    "lat": 1,
+    "lon": 1
+  },
+  "globalAttributes": {
+    "title": "ARGO Float Data",
+    "institution": "Mock Oceanographic Institute",
+    "source": "ARGO profiling float",
+    "references": "http://www.argo.net"
+  }
+}
